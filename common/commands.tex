@@ -1,0 +1,143 @@
+\input{../common/constants}
+
+%% Title
+\newcommand{\resumetitle}{
+    \begin{center}
+    {\huge \textbf{Alberto Alvarez}}\\[0.3em]
+    (305) 799--6515 $\bullet$ 
+    \href{mailto:aalberto0926@gmail.com}{aalberto0926@gmail.com} $\bullet$ 
+    11038 NW 44th Ter, Doral, FL
+    \end{center}
+    \vspace{\resumetitlesep}%
+}
+
+%% Section header
+\newcommand{\sectionheader}[1]{%
+    \vspace{\beforesectionsep}%
+    \noindent\textbf{#1}\\[-1em]%
+    \noindent\rule{\textwidth}{0.5pt}%
+}
+
+%% Education entry
+% Usage:
+% \educationentry
+% {University of Example}               % School
+% {Sep 2018}                           % start date
+% {Jun 2022}                           % end date
+% {School of Smarts}                   % School
+% {Bachelor of Science in Computer Science} % degree
+% {Exampletown}                           % Location
+% {
+%     \item Graduated with Honors
+%     \item Relevant Coursework: Data Structures, Algorithms, Database Systems
+% }
+\newcommand{\educationentry}[7]{%
+    % Line 1: School (left) and Date range (right)
+    \noindent\begin{minipage}[t]{0.7\textwidth}%
+        \textbf{#1}%
+    \end{minipage}%
+    \hfill%
+    \begin{minipage}[t]{0.25\textwidth}%
+        \raggedleft\textbf{#2 --- #3}%
+    \end{minipage}\\[\aftertitlesep]%
+    % Line 2: Degree (left) and GPA (right) (italics)
+    \noindent\begin{minipage}[t]{0.7\textwidth}%
+        \textit{#4, #5}%
+    \end{minipage}%
+    \hfill%
+    \begin{minipage}[t]{0.25\textwidth}%
+        \raggedleft\textit{#6}%
+    \end{minipage}%
+    % Line 3+: Bullet points
+    \vspace{\afterdetailsep}%   
+    \begin{itemize}[leftmargin=\bulletmargin, itemsep=\bulletsep]%
+        #7%
+    \end{itemize}%
+    \vspace{\afterbulletsep}%
+}
+
+%% Experience entry
+% Usage:
+% \experienceentry
+% {Awesome Company}                    % company
+% {Epic Team}                         % team
+% {Jan 2023}                         % start date
+% {Present}                          % end date
+% {Full Stack Developer}             % role
+% {React, Node.js, Python, AWS}      % technologies
+% {New York, NY}                     % location
+% {
+%     \item Developed responsive web applications using React and TypeScript
+%     \item Built RESTful APIs with Node.js and Express
+%     \item Implemented CI/CD pipelines reducing deployment time by 50\%
+%     \item Collaborated with cross-functional teams of 8+ members
+% }
+\newcommand{\experienceentry}[8]{%
+    % Line 1: Title (left) and Date range (right)
+    \noindent\begin{minipage}[t]{0.7\textwidth}%
+        \textbf{#1 --- #2}%
+    \end{minipage}%
+    \hfill%
+    \begin{minipage}[t]{0.25\textwidth}%
+        \raggedleft\textbf{#3 --- #4}%
+    \end{minipage}\\[\aftertitlesep]%
+    % Line 2: Role | Technologies (left) and location (right)
+    \noindent\begin{minipage}[t]{0.7\textwidth}%
+        \textit{#5 | #6}%
+    \end{minipage}%
+    \hfill%
+    \begin{minipage}[t]{0.25\textwidth}%
+        \raggedleft\textit{#7}%
+    \end{minipage}\\[\aftertitlesep]%
+    % Line 3+: Bullet points
+    \vspace{\afterdetailsep}%   
+    % \vspace{-1em}
+    \begin{itemize}[leftmargin=\bulletmargin, itemsep=\bulletsep]%
+        #8%
+    \end{itemize}%
+    \vspace{\afterbulletsep}%
+}
+
+%% Project entry
+% Usage:
+% \projectentry
+% {Awesome Project} % project name
+% {Jan 2023} % start date
+% {Dec 2023} % end date
+% {Web application} % project type
+% {React, TypeScript, Node.js} % technologies
+% {
+%     \item Made a project that does things
+% }
+
+\newcommand{\projectentry}[6]{%
+    % Line 1: Project name (left) and Date range (right)
+    \noindent\begin{minipage}[t]{0.7\textwidth}%
+        \textbf{#1}%
+    \end{minipage}%
+    \hfill%
+    \begin{minipage}[t]{0.25\textwidth}%
+        \raggedleft\textbf{#2 --- #3}%
+    \end{minipage}\\[\aftertitlesep]%
+    % Line 2: Project type (left)
+    \noindent\begin{minipage}[t]{0.7\textwidth}%
+        \textit{#4 --- #5}%
+    \end{minipage}\\[\aftertitlesep]%
+    % Line 4+: Bullet points
+    \vspace{\afterdetailsep}%
+    % \vspace{-1em}
+    \begin{itemize}[leftmargin=\bulletmargin, itemsep=\bulletsep]%
+        #6%
+    \end{itemize}%
+    \vspace{\afterbulletsep}%
+}
+
+%% Skills
+
+\newcommand{\skillentries}[1]{%
+    \vspace{-1em}%
+    \begin{itemize}[leftmargin=\bulletmargin, itemsep=\bulletsep]%
+        #1%
+    \end{itemize}%
+    \vspace{\afterbulletsep}%
+}
